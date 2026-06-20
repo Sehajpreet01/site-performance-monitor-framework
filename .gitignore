@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment — never commit real credentials
+.env
+
+# Generated reports
+reports/*.html
+reports/psi-history/
+reports/branch-comparisons/*.xlsx
+reports/branch-comparisons/.pending/
+
+# Node / Lighthouse
+node_modules/
+.lighthouse/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.suo
+*.user

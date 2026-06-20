@@ -1,0 +1,19 @@
+{
+  "dealers": [
+    {
+      "dealer_id": "demo-dealer-001",
+      "environment": "dev",
+      "urls": [
+        "https://your-dev-site.netlify.app/showroom/demo-dealer-001"
+      ]
+    },
+    {
+      "dealer_id": "demo-dealer-002",
+      "environment": "prod",
+      "urls": [
+        "https://www.your-live-site.com/showroom/",
+        "https://www.your-live-site.com/showroom/inventory/"
+      ]
+    }
+  ]
+}

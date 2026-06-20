@@ -1,0 +1,13 @@
+{
+  "dealers": [
+    {
+      "dealer_name": "demo-live-dealer",
+      "environment": "prod",
+      "urls": [
+        "https://www.example-dealer.com/",
+        "https://www.example-dealer.com/inventory/",
+        "https://www.example-dealer.com/about/"
+      ]
+    }
+  ]
+}
